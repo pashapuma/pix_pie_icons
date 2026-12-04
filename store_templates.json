@@ -1,5 +1,117 @@
 [
   {
+    "id": "Galaxy_Tab_S12_Ultra_MoonstoneGray_3D",
+    "name": "Galaxy_Tab_S12_Ultra_MoonstoneGray_3D",
+    "author": "HiShoot3i",
+    "is3D": true,
+    "isPremium": false
+  },
+  {
+    "id": "Galaxy_Tab_S12_Ultra_ObsidianBlack_3D",
+    "name": "Galaxy_Tab_S12_Ultra_ObsidianBlack_3D",
+    "author": "HiShoot3i",
+    "is3D": true,
+    "isPremium": true
+  },
+  {
+    "id": "iPhone_Duo_Midnight_3D",
+    "name": "iPhone_Duo_Midnight_3D",
+    "author": "HiShoot3i",
+    "is3D": true,
+    "isPremium": false
+  },
+  {
+    "id": "iPhone_Duo_Open_Midnight_3D",
+    "name": "iPhone_Duo_Open_Midnight_3D",
+    "author": "HiShoot3i",
+    "is3D": true,
+    "isPremium": true
+  },
+  {
+    "id": "iPhone_Duo_Open_White_3D",
+    "name": "iPhone_Duo_Open_White_3D",
+    "author": "HiShoot3i",
+    "is3D": true,
+    "isPremium": true
+  },
+  {
+    "id": "iPhone_Duo_White_3D",
+    "name": "iPhone_Duo_White_3D",
+    "author": "HiShoot3i",
+    "is3D": true,
+    "isPremium": false
+  },
+  {
+    "id": "Nothing_3_Black_3D",
+    "name": "Nothing_3_Black_3D",
+    "author": "HiShoot3i",
+    "is3D": true,
+    "isPremium": true
+  },
+  {
+    "id": "Pixel_11_Fold_Open_Obsidian_3D",
+    "name": "Pixel_11_Fold_Open_Obsidian_3D",
+    "author": "HiShoot3i",
+    "is3D": true,
+    "isPremium": true
+  },
+  {
+    "id": "Pixel_11_Fold_Open_Olive_3D",
+    "name": "Pixel_11_Fold_Open_Olive_3D",
+    "author": "HiShoot3i",
+    "is3D": true,
+    "isPremium": false
+  },
+  {
+    "id": "Pixel_12_Hazel_3D",
+    "name": "Pixel_12_Hazel_3D",
+    "author": "HiShoot3i",
+    "is3D": true,
+    "isPremium": true
+  },
+  {
+    "id": "Pixel_12_Obsidian_3D",
+    "name": "Pixel_12_Obsidian_3D",
+    "author": "HiShoot3i",
+    "is3D": true,
+    "isPremium": false
+  },
+  {
+    "id": "Pixel_12_Sangria_3D",
+    "name": "Pixel_12_Sangria_3D",
+    "author": "HiShoot3i",
+    "is3D": true,
+    "isPremium": true
+  },
+  {
+    "id": "Pixel_12_Tangerine_3D",
+    "name": "Pixel_12_Tangerine_3D",
+    "author": "HiShoot3i",
+    "is3D": true,
+    "isPremium": true
+  },
+  {
+    "id": "Pixel_12_Ultramarine_3D",
+    "name": "Pixel_12_Ultramarine_3D",
+    "author": "HiShoot3i",
+    "is3D": true,
+    "isPremium": true
+  },
+  {
+    "id": "Pixel_Tablet_Hazel_3D",
+    "name": "Pixel_Tablet_Hazel_3D",
+    "author": "HiShoot3i",
+    "is3D": true,
+    "isPremium": true
+  },
+  {
+    "id": "Pixel_Tablet_Porcelain_3D",
+    "name": "Pixel_Tablet_Porcelain_3D",
+    "author": "HiShoot3i",
+    "is3D": true,
+    "isPremium": false
+  },
+  {
     "id": "CMF_2_Pro_Black_3D",
     "name": "CMF_2_Pro_Black_3D",
     "author": "HiShoot3i",
