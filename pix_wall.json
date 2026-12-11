@@ -1,5 +1,14 @@
 [
 	{
+        "name": "Frost Blur Test",
+        "author": "PashaPuma",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Blur/frost_blur_1.jpg",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Blur/thumbnail/frost_blur_1_thumbnail.jpg",
+        "collections": "Blurred",
+        "downloadable": true,
+        "copyright": "PashaPuma"
+    },
+	{
         "name": "Wallpaper Dot 3",
         "author": "pashapuma",
         "url": "https://pashapuma.github.io/Wallpapers_app_3/Gradient/wallpaper_dot_3.jpg",
@@ -19183,7 +19192,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/StarWars/mandalorian_1.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/StarWars/thumbnail/mandalorian_1_thumbnail.png",
-		"collections": "StarWars",
+		"collections": "Films",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -19192,7 +19201,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/StarWars/mandalorian_2.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/StarWars/thumbnail/mandalorian_2_thumbnail.png",
-		"collections": "StarWars",
+		"collections": "Films",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -19201,7 +19210,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/StarWars/mandalorian_3.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/StarWars/thumbnail/mandalorian_3_thumbnail.png",
-		"collections": "StarWars",
+		"collections": "Films",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -19210,7 +19219,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/StarWars/mandalorian_4.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/StarWars/thumbnail/mandalorian_4_thumbnail.png",
-		"collections": "StarWars",
+		"collections": "Films",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -21182,7 +21191,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/summer_fun/summer_10.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/summer_fun/thumbnail/summer_10_thumbnail.png",
-		"collections": "Summer Fun",
+		"collections": "Abstract",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -21191,7 +21200,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/summer_fun/summer_9.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/summer_fun/thumbnail/summer_9_thumbnail.png",
-		"collections": "Summer Fun",
+		"collections": "Abstract",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -21200,7 +21209,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/summer_fun/summer_8.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/summer_fun/thumbnail/summer_8_thumbnail.png",
-		"collections": "Summer Fun",
+		"collections": "Abstract",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -21209,7 +21218,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/summer_fun/summer_7.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/summer_fun/thumbnail/summer_7_thumbnail.png",
-		"collections": "Summer Fun",
+		"collections": "Abstract",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -21218,7 +21227,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/summer_fun/summer_6.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/summer_fun/thumbnail/summer_6_thumbnail.png",
-		"collections": "Summer Fun",
+		"collections": "Abstract",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -21227,7 +21236,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/summer_fun/summer_5.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/summer_fun/thumbnail/summer_5_thumbnail.png",
-		"collections": "Summer Fun",
+		"collections": "Abstract",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -21236,7 +21245,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/summer_fun/summer_4.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/summer_fun/thumbnail/summer_4_thumbnail.png",
-		"collections": "Summer Fun",
+		"collections": "Abstract",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -21245,7 +21254,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/summer_fun/summer_3.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/summer_fun/thumbnail/summer_3_thumbnail.png",
-		"collections": "Summer Fun",
+		"collections": "Abstract",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -21254,7 +21263,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/summer_fun/summer_2.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/summer_fun/thumbnail/summer_2_thumbnail.png",
-		"collections": "Summer Fun",
+		"collections": "Abstract",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -21263,7 +21272,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/summer_fun/summer_1.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/summer_fun/thumbnail/summer_1_thumbnail.png",
-		"collections": "Summer Fun",
+		"collections": "Abstract",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -21317,7 +21326,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/Marvel/moon_khonshu_1.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/Marvel/thumbnail/moon_khonshu_1_thumbnail.png",
-		"collections": "Marvel",
+		"collections": "Films",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -21326,7 +21335,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/Marvel/moon_khonshu_2.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/Marvel/thumbnail/moon_khonshu_2_thumbnail.png",
-		"collections": "Marvel",
+		"collections": "Films",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -21335,7 +21344,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/Marvel/moon_khonshu_3.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/Marvel/thumbnail/moon_khonshu_3_thumbnail.png",
-		"collections": "Marvel",
+		"collections": "Films",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -21731,7 +21740,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/StarWars/fett_1.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/StarWars/thumbnail/fett_1_thumbnail.png",
-		"collections": "StarWars",
+		"collections": "Films",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -21740,7 +21749,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/StarWars/manda_1.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/StarWars/thumbnail/manda_1_thumbnail.png",
-		"collections": "StarWars",
+		"collections": "Films",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -21749,7 +21758,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/StarWars/boba_fet.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/StarWars/thumbnail/boba_fet_thumbnail.png",
-		"collections": "StarWars",
+		"collections": "Films",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -21758,7 +21767,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/StarWars/boba_fet_2.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/StarWars/thumbnail/boba_fet_2_thumbnail.png",
-		"collections": "StarWars",
+		"collections": "Films",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -21767,7 +21776,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/StarWars/boba_fet_3.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/StarWars/thumbnail/boba_fet_3_thumbnail.png",
-		"collections": "StarWars",
+		"collections": "Films",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -21776,7 +21785,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/StarWars/boba_fet_4.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/StarWars/thumbnail/boba_fet_4_thumbnail.png",
-		"collections": "StarWars",
+		"collections": "Films",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -22999,7 +23008,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/StarWars/Death_Star.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/StarWars/thumbnail/Death_Star_thumbnail.png",
-		"collections": "StarWars",
+		"collections": "Films",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -23008,7 +23017,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/StarWars/Death_Star_2.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/StarWars/thumbnail/Death_Star_2_thumbnail.png",
-		"collections": "StarWars",
+		"collections": "Films",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -23017,7 +23026,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/StarWars/Death_Star_3.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/StarWars/thumbnail/Death_Star_3_thumbnail.png",
-		"collections": "StarWars",
+		"collections": "Films",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -23098,7 +23107,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/StarWars/Grogu.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/StarWars/thumbnail/Grogu_thumbnail.png",
-		"collections": "StarWars",
+		"collections": "Films",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -23107,7 +23116,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/StarWars/mandalorian_outline.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/StarWars/thumbnail/mandalorian_outline_thumbnail.png",
-		"collections": "StarWars",
+		"collections": "Films",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -23116,7 +23125,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/StarWars/mandalorian_outline_2.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/StarWars/thumbnail/mandalorian_outline_2_thumbnail.png",
-		"collections": "StarWars",
+		"collections": "Films",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -23665,7 +23674,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/pixel4a_bubbles/pixel4a_bubbles_1.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/pixel4a_bubbles/thumbnail/pixel4a_bubbles_1_thumbnail.png",
-		"collections": "4a Bubbles",
+		"collections": "Pixel",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -23674,7 +23683,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/pixel4a_bubbles/pixel4a_bubbles_2.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/pixel4a_bubbles/thumbnail/pixel4a_bubbles_2_thumbnail.png",
-		"collections": "4a Bubbles",
+		"collections": "Pixel",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -23683,7 +23692,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/pixel4a_bubbles/pixel4a_bubbles_3.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/pixel4a_bubbles/thumbnail/pixel4a_bubbles_3_thumbnail.png",
-		"collections": "4a Bubbles",
+		"collections": "Pixel",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -23692,7 +23701,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/pixel4a_bubbles/pixel4a_bubbles_4.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/pixel4a_bubbles/thumbnail/pixel4a_bubbles_4_thumbnail.png",
-		"collections": "4a Bubbles",
+		"collections": "Pixel",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -23701,7 +23710,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/pixel4a_bubbles/pixel4a_bubbles_5.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/pixel4a_bubbles/thumbnail/pixel4a_bubbles_5_thumbnail.png",
-		"collections": "4a Bubbles",
+		"collections": "Pixel",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -23710,7 +23719,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/pixel4a_bubbles/pixel4a_bubbles_6.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/pixel4a_bubbles/thumbnail/pixel4a_bubbles_6_thumbnail.png",
-		"collections": "4a Bubbles",
+		"collections": "Pixel",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -23719,7 +23728,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/pixel4a_bubbles/pixel4a_bubbles_7.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/pixel4a_bubbles/thumbnail/pixel4a_bubbles_7_thumbnail.png",
-		"collections": "4a Bubbles",
+		"collections": "Pixel",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -23728,7 +23737,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/pixel4a_bubbles/pixel4a_bubbles_8.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/pixel4a_bubbles/thumbnail/pixel4a_bubbles_8_thumbnail.png",
-		"collections": "4a Bubbles",
+		"collections": "Pixel",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -23737,7 +23746,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/pixel4a_bubbles/pixel4a_bubbles_9.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/pixel4a_bubbles/thumbnail/pixel4a_bubbles_9_thumbnail.png",
-		"collections": "4a Bubbles",
+		"collections": "Pixel",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -23746,7 +23755,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/pixel4a_bubbles/pixel4a_bubbles_10.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/pixel4a_bubbles/thumbnail/pixel4a_bubbles_10_thumbnail.png",
-		"collections": "4a Bubbles",
+		"collections": "Pixel",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -24178,7 +24187,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/pixel4a/pixel4a_1.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/pixel4a/thumbnail/pixel4a_1_thumbnail.png",
-		"collections": "Pix4a",
+		"collections": "Pixel",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -24187,7 +24196,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/pixel4a/pixel4a_2.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/pixel4a/thumbnail/pixel4a_2_thumbnail.png",
-		"collections": "Pix4a",
+		"collections": "Pixel",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -24196,7 +24205,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/pixel4a/pixel4a_3.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/pixel4a/thumbnail/pixel4a_3_thumbnail.png",
-		"collections": "Pix4a",
+		"collections": "Pixel",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -24205,7 +24214,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/pixel4a/pixel4a_4.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/pixel4a/thumbnail/pixel4a_4_thumbnail.png",
-		"collections": "Pix4a",
+		"collections": "Pixel",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -24214,7 +24223,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/pixel4a/pixel4a_5.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/pixel4a/thumbnail/pixel4a_5_thumbnail.png",
-		"collections": "Pix4a",
+		"collections": "Pixel",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -24223,7 +24232,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/pixel4a/pixel4a_6.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/pixel4a/thumbnail/pixel4a_6_thumbnail.png",
-		"collections": "Pix4a",
+		"collections": "Pixel",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -24232,7 +24241,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/pixel4a/pixel4a_7.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/pixel4a/thumbnail/pixel4a_7_thumbnail.png",
-		"collections": "Pix4a",
+		"collections": "Pixel",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -24241,7 +24250,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/pixel4a_bubbles/pixel4a_prew_1.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/pixel4a_bubbles/thumbnail/pixel4a_prew_1_thumbnail.png",
-		"collections": "4a Bubbles",
+		"collections": "Pixel",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -24250,7 +24259,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/pixel4a_bubbles/pixel4a_prew_2.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/pixel4a_bubbles/thumbnail/pixel4a_prew_2_thumbnail.png",
-		"collections": "4a Bubbles",
+		"collections": "Pixel",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -24259,7 +24268,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/pixel4a_bubbles/pixel4a_outline.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/pixel4a_bubbles/thumbnail/pixel4a_outline_thumbnail.png",
-		"collections": "4a Bubbles",
+		"collections": "Pixel",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -24268,7 +24277,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/pixel4a_bubbles/pixel4a_outline_amoled.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/pixel4a_bubbles/thumbnail/pixel4a_outline_amoled_thumbnail.png",
-		"collections": "4a Bubbles",
+		"collections": "Pixel",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
@@ -24277,7 +24286,7 @@
 		"author": "Pashapuma",
 		"url": "https://pashapuma.github.io/Wallpapers_app/pixel4a_bubbles/pixel4a_outline_light.png",
 		"thumbnail": "https://pashapuma.github.io/Wallpapers_app/pixel4a_bubbles/thumbnail/pixel4a_outline_light_thumbnail.png",
-		"collections": "4a Bubbles",
+		"collections": "Pixel",
 		"downloadable": true,
 		"copyright": "PashaPuma Design"
 	},
