@@ -1,12 +1,390 @@
 [
 	{
-        "name": "Frost Blur Test",
-        "author": "PashaPuma",
-        "url": "https://pashapuma.github.io/Wallpapers_app_3/Blur/frost_blur_1.jpg",
-        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Blur/thumbnail/frost_blur_1_thumbnail.jpg",
-        "collections": "Blurred",
+        "name": "Wallpaper Dot 7",
+        "author": "pashapuma",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Gradient/wallpaper_dot_7.jpg",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Gradient/thumbnail/wallpaper_dot_7_thumbnail.jpg",
+        "collections": "Textures",
         "downloadable": true,
-        "copyright": "PashaPuma"
+        "copyright": "PashaPuma Design"
+    },
+    {
+        "name": "Wallpaper Dot 8",
+        "author": "pashapuma",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Gradient/wallpaper_dot_8.jpg",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Gradient/thumbnail/wallpaper_dot_8_thumbnail.jpg",
+        "collections": "Textures",
+        "downloadable": true,
+        "copyright": "PashaPuma Design"
+    },
+    {
+        "name": "Motorola Signature 27 Wallpaper 1",
+        "author": "Motorola",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/OtherDevices/motorola_signature27_1.jpg",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/OtherDevices/thumbnail/motorola_signature27_1_thumbnail.jpg",
+        "collections": "OtherDevices",
+        "downloadable": true,
+        "copyright": "Motorola"
+    },
+    {
+        "name": "Motorola Signature 27 Wallpaper 2",
+        "author": "Motorola",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/OtherDevices/motorola_signature27_2.jpg",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/OtherDevices/thumbnail/motorola_signature27_2_thumbnail.jpg",
+        "collections": "OtherDevices",
+        "downloadable": true,
+        "copyright": "Motorola"
+    },
+    {
+        "name": "Honor 700 Wallpaper 1",
+        "author": "Honor",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/OtherDevices/honor_700_wall_1.jpg",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/OtherDevices/thumbnail/honor_700_wall_1_thumbnail.jpg",
+        "collections": "OtherDevices",
+        "downloadable": true,
+        "copyright": "Honor"
+    },
+    {
+        "name": "Honor 700 Wallpaper 2",
+        "author": "Honor",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/OtherDevices/honor_700_wall_2.jpg",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/OtherDevices/thumbnail/honor_700_wall_2_thumbnail.jpg",
+        "collections": "OtherDevices",
+        "downloadable": true,
+        "copyright": "Honor"
+    },
+    {
+        "name": "Honor 700 Wallpaper 3",
+        "author": "Honor",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/OtherDevices/honor_700_wall_3.jpg",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/OtherDevices/thumbnail/honor_700_wall_3_thumbnail.jpg",
+        "collections": "OtherDevices",
+        "downloadable": true,
+        "copyright": "Honor"
+    },
+    {
+        "name": "Honor 700 Wallpaper 4",
+        "author": "Honor",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/OtherDevices/honor_700_wall_4.jpg",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/OtherDevices/thumbnail/honor_700_wall_4_thumbnail.jpg",
+        "collections": "OtherDevices",
+        "downloadable": true,
+        "copyright": "Honor"
+    },
+    {
+        "name": "Honor 700 Wallpaper 5",
+        "author": "Honor",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/OtherDevices/honor_700_wall_5.jpg",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/OtherDevices/thumbnail/honor_700_wall_5_thumbnail.jpg",
+        "collections": "OtherDevices",
+        "downloadable": true,
+        "copyright": "Honor"
+    },
+    {
+        "name": "Honor 700 Wallpaper 6",
+        "author": "Honor",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/OtherDevices/honor_700_wall_6.jpg",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/OtherDevices/thumbnail/honor_700_wall_6_thumbnail.jpg",
+        "collections": "OtherDevices",
+        "downloadable": true,
+        "copyright": "Honor"
+    },
+    {
+        "name": "Windows 11 1",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_1.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_1_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 2",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_2.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_2_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 3",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_3.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_3_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 4",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_4.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_4_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 5",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_5.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_5_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 6",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_6.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_6_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 7",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_7.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_7_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 8",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_8.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_8_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 9",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_9.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_9_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 10",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_10.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_10_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 11",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_11.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_11_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 12",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_12.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_12_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 13",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_13.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_13_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 14",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_14.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_14_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 15",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_15.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_15_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 16",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_16.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_16_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 17",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_17.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_17_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 18",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_18.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_18_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 19",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_19.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_19_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 20",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_20.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_20_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 21",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_21.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_21_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 22",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_22.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_22_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 23",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_23.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_23_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 24",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_24.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_24_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 25",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_25.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_25_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 26",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_26.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_26_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 27",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_27.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_27_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 28",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_28.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_28_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 29",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_29.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_29_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 30",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_30.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_30_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 31",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_31.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_31_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 32",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_32.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_32_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
+    },
+    {
+        "name": "Windows 11 33",
+        "author": "Microsoft",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/windows_11_33.png",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Microsoft/thumbnail/windows_11_33_thumbnail.png",
+        "collections": "Microsoft",
+        "downloadable": true,
+        "copyright": "Microsoft"
     },
 	{
         "name": "Wallpaper Dot 3",
