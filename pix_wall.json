@@ -1,5 +1,131 @@
 [
 	{
+		"name": "Wall Merry Christmas 1",
+		"author": "Pashapuma",
+		"url": "https://pashapuma.github.io/Wallpapers_app_3/Nature/wall_merry_christmas_1.jpg",
+		"thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Nature/thumbnail/wall_merry_christmas_1_thumbnail.jpg",
+		"collections": "holidays",
+		"downloadable": true,
+		"copyright": "PashaPuma Design"
+	},
+	{
+		"name": "Wall Merry Christmas 2",
+		"author": "Pashapuma",
+		"url": "https://pashapuma.github.io/Wallpapers_app_3/Nature/wall_merry_christmas_2.jpg",
+		"thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Nature/thumbnail/wall_merry_christmas_2_thumbnail.jpg",
+		"collections": "holidays",
+		"downloadable": true,
+		"copyright": "PashaPuma Design"
+	},
+	{
+		"name": "Wall Merry Christmas 3",
+		"author": "Pashapuma",
+		"url": "https://pashapuma.github.io/Wallpapers_app_3/Nature/wall_merry_christmas_3.jpg",
+		"thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Nature/thumbnail/wall_merry_christmas_3_thumbnail.jpg",
+		"collections": "holidays",
+		"downloadable": true,
+		"copyright": "PashaPuma Design"
+	},
+	{
+        "name": "Smoke Gradient 1",
+        "author": "PashaPuma Design",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Gradient/smoke_gradient_1.jpg",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Gradient/thumbnail/smoke_gradient_1_thumbnail.jpg",
+        "collections": "Gradient",
+        "downloadable": true,
+        "copyright": "PashaPuma Design"
+    },
+	{
+        "name": "Smoke Gradient 2",
+        "author": "PashaPuma Design",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Gradient/smoke_gradient_2.jpg",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Gradient/thumbnail/smoke_gradient_2_thumbnail.jpg",
+        "collections": "Gradient",
+        "downloadable": true,
+        "copyright": "PashaPuma Design"
+    },
+	{
+        "name": "Smoke Gradient 3",
+        "author": "PashaPuma Design",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Gradient/smoke_gradient_3.jpg",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Gradient/thumbnail/smoke_gradient_3_thumbnail.jpg",
+        "collections": "Gradient",
+        "downloadable": true,
+        "copyright": "PashaPuma Design"
+    },
+	{
+        "name": "Pixelated Gradient 17",
+        "author": "PashaPuma Design",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Gradient/pixelated_gradient_17.jpg",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Gradient/thumbnail/pixelated_gradient_17_thumbnail.jpg",
+        "collections": "Gradient",
+        "downloadable": true,
+        "copyright": "PashaPuma Design"
+    },
+	{
+        "name": "Pixelated Gradient 18",
+        "author": "PashaPuma Design",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Gradient/pixelated_gradient_18.jpg",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Gradient/thumbnail/pixelated_gradient_18_thumbnail.jpg",
+        "collections": "Gradient",
+        "downloadable": true,
+        "copyright": "PashaPuma Design"
+    },
+	{
+        "name": "Pixelated Gradient 19",
+        "author": "PashaPuma Design",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Gradient/pixelated_gradient_19.jpg",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Gradient/thumbnail/pixelated_gradient_19_thumbnail.jpg",
+        "collections": "Gradient",
+        "downloadable": true,
+        "copyright": "PashaPuma Design"
+    },
+	{
+        "name": "Pixelated Gradient 20",
+        "author": "PashaPuma Design",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Gradient/pixelated_gradient_20.jpg",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Gradient/thumbnail/pixelated_gradient_20_thumbnail.jpg",
+        "collections": "Gradient",
+        "downloadable": true,
+        "copyright": "PashaPuma Design"
+    },
+	{
+        "name": "Pixelated Gradient 21",
+        "author": "PashaPuma Design",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Gradient/pixelated_gradient_21.jpg",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Gradient/thumbnail/pixelated_gradient_21_thumbnail.jpg",
+        "collections": "Gradient",
+        "downloadable": true,
+        "copyright": "PashaPuma Design"
+    },
+	{
+        "name": "Pixelated Gradient 22",
+        "author": "PashaPuma Design",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Gradient/pixelated_gradient_22.jpg",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Gradient/thumbnail/pixelated_gradient_22_thumbnail.jpg",
+        "collections": "Gradient",
+        "downloadable": true,
+        "copyright": "PashaPuma Design"
+    },
+	{
+        "name": "Pixelated Gradient 23",
+        "author": "PashaPuma Design",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Gradient/pixelated_gradient_23.jpg",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Gradient/thumbnail/pixelated_gradient_23_thumbnail.jpg",
+        "collections": "Gradient",
+        "downloadable": true,
+        "copyright": "PashaPuma Design"
+    },
+	{
+        "name": "Pixelated Gradient 24",
+        "author": "PashaPuma Design",
+        "url": "https://pashapuma.github.io/Wallpapers_app_3/Gradient/pixelated_gradient_24.jpg",
+        "thumbnail": "https://pashapuma.github.io/Wallpapers_app_3/Gradient/thumbnail/pixelated_gradient_24_thumbnail.jpg",
+        "collections": "Gradient",
+        "downloadable": true,
+        "copyright": "PashaPuma Design"
+    },
+	{
 		"name": "Photo Wall From Drone 1",
         "author": "PashaPuma",
         "url": "https://pashapuma.github.io/Wallpapers_app_3/PhotoWalls/photo_wall_from_drone_1.jpg",
